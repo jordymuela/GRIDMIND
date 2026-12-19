@@ -1,0 +1,131 @@
+{
+  "source": "Open Power System Data (ENTSO-E) ES 2019, scaled to a ~1 GW system",
+  "test_period": "2019-10-01 to 2019-12-31",
+  "days": 91,
+  "runtime_s": 498,
+  "forecast": [
+    {
+      "target": "demand_city",
+      "mae": 29.18,
+      "nmae_pct": 4.8,
+      "naive_nmae_pct": 5.06,
+      "skill_pct": 5.18,
+      "tso_nmae_pct": NaN
+    },
+    {
+      "target": "demand_industry",
+      "mae": 18.43,
+      "nmae_pct": 4.94,
+      "naive_nmae_pct": 5.06,
+      "skill_pct": 2.31,
+      "tso_nmae_pct": NaN
+    },
+    {
+      "target": "solar_cf",
+      "mae": 0.04,
+      "nmae_pct": 27.96,
+      "naive_nmae_pct": 30.56,
+      "skill_pct": 8.5,
+      "tso_nmae_pct": NaN
+    },
+    {
+      "target": "wind_cf",
+      "mae": 0.16,
+      "nmae_pct": 39.01,
+      "naive_nmae_pct": 34.61,
+      "skill_pct": -12.71,
+      "tso_nmae_pct": NaN
+    },
+    {
+      "target": "total_demand",
+      "mae": 47.58,
+      "nmae_pct": 4.85,
+      "naive_nmae_pct": NaN,
+      "skill_pct": NaN,
+      "tso_nmae_pct": 1.06
+    }
+  ],
+  "siting": [
+    {
+      "bus": "SOUTH",
+      "saving_eur": 4069117.0,
+      "co2_avoided_t": 15033.0,
+      "curtailment_avoided_mwh": 19923.0
+    },
+    {
+      "bus": "NORTH",
+      "saving_eur": 2611802.0,
+      "co2_avoided_t": 9190.0,
+      "curtailment_avoided_mwh": 9799.0
+    },
+    {
+      "bus": "CITY",
+      "saving_eur": 2564824.0,
+      "co2_avoided_t": 7684.0,
+      "curtailment_avoided_mwh": 179.0
+    },
+    {
+      "bus": "INDUSTRY",
+      "saving_eur": 2472874.0,
+      "co2_avoided_t": 9651.0,
+      "curtailment_avoided_mwh": 17893.0
+    }
+  ],
+  "battery": {
+    "bus": "SOUTH",
+    "mw": 200,
+    "mwh": 800
+  },
+  "flex_share_industry": 0.15,
+  "baseline": {
+    "cost_eur": 103045493.7,
+    "fuel_eur": 103045493.7,
+    "co2_t": 497259.3,
+    "curtailed_mwh": 81606.9,
+    "shed_mwh": 0.0,
+    "renewable_mwh": 860459.5,
+    "demand_mwh": 2145287.9,
+    "congested_line_hours": 742.0,
+    "override": 0.0
+  },
+  "gridmind": {
+    "cost_eur": 100485226.9,
+    "fuel_eur": 100485226.9,
+    "co2_t": 487547.9,
+    "curtailed_mwh": 66520.9,
+    "shed_mwh": 0.0,
+    "renewable_mwh": 875545.5,
+    "demand_mwh": 2145287.9,
+    "congested_line_hours": 690.0,
+    "override": 1.0,
+    "battery_throughput_mwh": 40615.6,
+    "flex_shifted_mwh": 29564.7
+  },
+  "perfect_foresight": {
+    "cost_eur": 98335213.0,
+    "fuel_eur": 98335213.0,
+    "co2_t": 479509.2,
+    "curtailed_mwh": 58336.3,
+    "shed_mwh": 0.0,
+    "renewable_mwh": 883730.2,
+    "demand_mwh": 2145287.9,
+    "congested_line_hours": 733.0,
+    "override": 0.0,
+    "battery_throughput_mwh": 41884.9,
+    "flex_shifted_mwh": 25951.2
+  },
+  "improvement": {
+    "cost_pct": 2.5,
+    "cost_eur": 2560267,
+    "co2_pct": 2.0,
+    "co2_t": 9711,
+    "curtailment_pct": 18.5,
+    "congestion_pct": 7.0,
+    "renewable_share_base": 40.1,
+    "renewable_share_gm": 40.8,
+    "override_days": 1,
+    "shed_base_mwh": 0.0,
+    "shed_gm_mwh": 0.0,
+    "capture_of_perfect_pct": 54.4
+  }
+}

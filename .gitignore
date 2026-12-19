@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
-results*/
+results_*/
 *.csv
 !data/*.csv
+!results/summary_*.json
