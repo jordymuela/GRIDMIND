@@ -1,0 +1,5 @@
+pypsa>=1.0
+highspy
+scikit-learn
+pandas
+numpy
