@@ -53,3 +53,7 @@ https://data.open-power-system-data.org/time_series/ (covers 2015–2020).
 2. Probabilistic forecasts and shorter re-planning intervals (intraday re-planning every 6 h is in).
 3. Reserve and ramping constraints; unit commitment for gas.
 4. Larger network (PyPSA-Eur) and a validation partner.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
